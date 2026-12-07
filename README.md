@@ -127,7 +127,7 @@ ROWS FETCH NEXT " + dm.Take + " ROWS ONLY;";
 1. Clone or download this repository.
 2. Open the solution file from either:
    - `NET5/`
-   - `NET6/EFGrid/`
+   - the repository root
 3. Restore all NuGet packages.
 4. Ensure the `NORTHWND.MDF` database is available in the application's `App_Data` folder.
 5. Build the solution.
@@ -141,7 +141,7 @@ ROWS FETCH NEXT " + dm.Take + " ROWS ONLY;";
 3. Navigate to the desired sample project directory.
 
 ```bash
-cd NET6/EFGrid
+cd <repository root or NET5/EFGrid>
 dotnet restore
 dotnet run
 ```
@@ -158,8 +158,8 @@ dotnet run
 
 ## Project Structure
 
-- `NET6/EFGrid/Pages/Index.razor` — contains the `SfGrid` implementation, `Order` model, and Grid configuration.
-- `NET6/EFGrid/` — contains the .NET 6 sample demonstrating SQL Server binding through a custom adaptor.
+- `Components/Pages/Home.razor` — contains the `SfGrid` implementation, `Order` model, and Grid configuration.
+- The repository root — contains the .NET 10 sample demonstrating SQL Server binding through a custom adaptor.
 - `NET5/` — contains the .NET 5 implementation of the SQL databinding sample.
 - `App_Data/NORTHWND.MDF` — SQL Server database used as the sample data source.
 - Custom `DataAdaptor` implementation — overrides `Read(DataManagerRequest dm, string key = null)` to execute SQL queries and return Grid data.
